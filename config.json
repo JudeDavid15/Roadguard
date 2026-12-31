@@ -1,0 +1,23 @@
+{
+    "project": "RoadGuard",
+    "model": {
+        "architecture": "YOLO26n",
+        "format": "ONNX",
+        "models": {
+            "640": "models/roadguard_oversampled_640.onnx",
+            "960": "models/roadguard_oversampled_960.onnx"
+        },
+        "classes": {
+            "0": "pedestrian",
+            "1": "rider"
+        }
+    },
+    "inference": {
+        "execution_provider": "CPUExecutionProvider",
+        "confidence_thresholds": {
+            "pedestrian": 0.20,
+            "rider": 0.30
+        },
+        "iou_threshold": 0.40
+    }
+}

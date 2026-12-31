@@ -1,0 +1,55 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+outputs/*
+!outputs/test/
+!outputs/test/*
+*.log
+.DS_Store
+datasets/
+data/
+runs/
+*.pt
+*.pth
+@"
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Training checkpoints and large model files
+*.pt
+*.pth
+*.ckpt/
+
+# Raw datasets and experiment archives
+RoadGuard_Experiments/
+datasets/
+dataset/
+
+# Temporary diagnostics
+diagnostic_outputs/
+check_iou.py
+diagnose_image.py
+audit_conditions.py
+consolidate_report.py
+
+# Generated outputs (keep only selected demo files)
+outputs/*
+!outputs/test/
+!outputs/test/*.jpg
+!outputs/test/*.json
+
+# Local environment
+.env
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
