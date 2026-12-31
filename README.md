@@ -95,7 +95,7 @@ These results indicate close agreement on the evaluated sample, not universal eq
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/JudeDavid15/Roadguard.git
 cd RoadGuard
 ```
 
